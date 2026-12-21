@@ -1,0 +1,23 @@
+[package]
+name = "libs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+proconio = "0.5.0"
+ac-library-rs = "0.2.0"
+amplify = { version = "4.9.0", features = ["all"] }
+btreemultimap = "0.1.1"
+counter = "0.7.1"
+itertools = "0.14.0"
+memoise = "0.3.2"
+multimap = "0.10.1"
+nalgebra = "0.34.2"
+ndarray = "0.17.2"
+num-integer = { version = "0.1.46", features = ["i128"] }
+num-rational = "0.4.2"
+num-traits = "0.2.19"
+rand = "0.10.1"
+recur-fn = "2.2.0"
+regex = "1.12.3"
+superslice = "1.0.0"
