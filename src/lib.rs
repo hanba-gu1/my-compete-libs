@@ -1,3 +1,5 @@
+// https://github.com/hanba-gu1/my-compete-libs
+
 pub mod bit;
 pub mod frac;
 pub mod functions;
