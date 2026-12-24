@@ -11,11 +11,3 @@ pub mod my_mod_int;
 pub mod next_position;
 pub mod slice_ext;
 pub mod traits;
-
-pub mod prelude {
-    pub use crate::{
-        slice_ext::SliceExt as _,
-        iter_ext::IterExt as _,
-        traits::*,
-    };
-}
