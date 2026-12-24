@@ -1,8 +1,5 @@
 use num_integer::Integer;
 
-pub fn id<T>(x: T) -> T {
-    x
-}
 pub fn composition<S, T, U>(f: impl Fn(T) -> U, g: impl Fn(S) -> T) -> impl Fn(S) -> U {
     move |x| f(g(x))
 }
